@@ -35,10 +35,10 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "hono": "^4.13.21",
+    "hono": "^4.13.23",
     "pg": "^8.23.1",
     "ponder": "^0.18.9",
-    "viem": "^2.58.4"
+    "viem": "^2.58.8"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
