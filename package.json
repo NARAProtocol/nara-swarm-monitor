@@ -37,8 +37,8 @@
   "dependencies": {
     "hono": "^4.13.21",
     "pg": "^8.23.1",
-    "ponder": "^0.18.9",
-    "viem": "^2.58.4"
+    "ponder": "^0.18.10",
+    "viem": "^2.58.12"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
